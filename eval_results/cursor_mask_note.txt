@@ -1,0 +1,8 @@
+CURSOR MASK DOCUMENTATION
+=========================
+Source video: drone_video.mp4 (888x864, 30.01 fps, 511 frames)
+Masked video: eval_results/drone_video_masked.mp4
+Cursor artifact location: center ~(625, 737), box [x: 612..640, y: 718..756] (width=28px, height=38px)
+Active frames masked: 0 to 394 (total 395 frames)
+Masking method: Filled bounding box with surrounding 5-pixel ring median BGR colour, soft Gaussian blended.
+Purpose: Eliminates Windows mouse pointer screen-recording artifact from detector input so all evaluation reflects true drone detection.

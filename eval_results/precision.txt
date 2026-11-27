@@ -1,0 +1,8 @@
+Box precision: 100.0% (18/18)
+
+--- Evaluation Breakdown ---
+Index evaluated: eval_mid/crop_index_clean.csv
+Total evaluated crops: 18
+Correct drone boxes: 18
+Non-drone false positives: 0
+Non-drone crop numbers: None (all boxes confirmed as drones)

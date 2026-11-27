@@ -1,0 +1,4 @@
+Track,Setup,Windows,Scale (px),StayStill NormADE,ConstVel NormADE,LSTM NormADE,ConstVel ADE (px),LSTM ADE (px),CV Heading Acc,LSTM Heading Acc,Maj Baseline
+Track 1 (Small Drone),Setup B (Native 30 Hz),5,0.05,3.09x,5.64x,5.95x,0.27,0.29,40.0%,60.0%,40.0%
+Track 132 (Large Drone),Setup A (10 Hz Resampled),2,28.14,4.18x,6.55x,6.01x,184.29,169.04,50.0%,50.0%,50.0%
+Track 132 (Large Drone),Setup B (Native 30 Hz),10,9.85,6.01x,2.62x,3.11x,25.79,30.68,70.0%,50.0%,70.0%

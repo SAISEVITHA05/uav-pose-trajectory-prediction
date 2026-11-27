@@ -1,0 +1,27 @@
+# big data
+seraphim-drone-dataset/
+seraphim_subset/
+seraphim_with_negatives/
+dataset_negatives/
+downloaded_negatives/
+Synthetic-UAV-Flight-Trajectories/
+gt_frames/
+manual_check/
+manual_check_multi/
+_archive/
+
+# videos and large outputs
+*.mp4
+*.avi
+*.zip
+
+# python / tools
+__pycache__/
+.ultralytics/
+.vscode/
+*.pyc
+
+# weights (keep only best.pt files)
+*.pt
+!runs/detect/runs_drone/yolov8n_seraphim/weights/best.pt
+!runs/detect/runs_drone/yolov8n_seraphim_negatives_v2/weights/best.pt

@@ -1,0 +1,6 @@
+Track,Setup,Windows,Scale_px,StayStill_NormADE,CV_NormADE,LSTM_NormADE,StayStill_ADE_CI,CV_ADE_CI,LSTM_ADE_CI,CV_HeadAcc,LSTM_HeadAcc,Maj_HeadAcc
+"Track 1 (Small, ~23x32px)",Mismatched (10Hz LSTM @ 30Hz),5,0.05,3.09x,5.64x,12.31x,"0.15 [0.09,0.20]","0.27 [0.15,0.39]","0.59 [0.34,0.92]",40.0%,20.0%,40.0%
+"Track 1 (Small, ~23x32px)",Fix B (30Hz LSTM @ 30Hz native),5,0.05,3.09x,5.64x,8.39x,"0.15 [0.09,0.20]","0.27 [0.15,0.39]","0.40 [0.18,0.63]",40.0%,40.0%,40.0%
+"Track 132 (Large, ~281x166px)",Mismatched (10Hz LSTM @ 30Hz),13,6.49,6.38x,1.83x,4.42x,"41.37 [28.51,54.64]","11.85 [8.43,15.57]","28.64 [15.88,44.45]",76.9%,23.1%,76.9%
+"Track 132 (Large, ~281x166px)",Fix A (10Hz LSTM @ 10Hz every 3rd),4,18.76,4.91x,1.29x,2.12x,"92.08 [50.42,145.92]","24.22 [14.25,33.76]","39.74 [22.13,63.11]",75.0%,50.0%,75.0%
+"Track 132 (Large, ~281x166px)",Fix B (30Hz LSTM @ 30Hz native),13,6.49,6.38x,1.83x,2.52x,"41.37 [28.51,54.64]","11.85 [8.43,15.57]","16.32 [11.77,21.40]",76.9%,69.2%,76.9%

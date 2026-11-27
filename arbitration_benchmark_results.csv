@@ -1,0 +1,5 @@
+Variant,HeldOut_Neg_FA,Test_10_FA,False_Alarm_Test_Images,drone_image_Detected,Video_Drone_Coverage,Video_Avg_Boxes
+baseline,18.0% (9/50),70.0% (7/10),"Screenshot 2026-11-24 203109.png, Screenshot 2026-11-24 203503.png, Screenshot 2026-11-24 203710.png, Screenshot 2026-11-24 203851.png, Screenshot 2026-11-24 204047.png, Screenshot 2026-11-24 204144.png, Screenshot 2026-11-24 204158.png",YES,60.0% (30/50),0.60
+variant1,16.0% (8/50),30.0% (3/10),"Screenshot 2026-11-24 203109.png, Screenshot 2026-11-24 203503.png, Screenshot 2026-11-24 204144.png",NO,60.0% (30/50),0.60
+variant2,18.0% (9/50),20.0% (2/10),"Screenshot 2026-11-24 203109.png, Screenshot 2026-11-24 203503.png",YES,60.0% (30/50),0.60
+variant3,14.0% (7/50),20.0% (2/10),"Screenshot 2026-11-24 203109.png, Screenshot 2026-11-24 203503.png",NO,60.0% (30/50),0.60

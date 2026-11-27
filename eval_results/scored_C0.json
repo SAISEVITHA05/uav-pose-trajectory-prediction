@@ -1,0 +1,37 @@
+{
+  "config": "C0",
+  "total_crops": 26,
+  "non_drone_crops": [
+    3,
+    8,
+    9,
+    10,
+    11,
+    13
+  ],
+  "correct_boxes": 20,
+  "precision": 76.92307692307693,
+  "sampled_frames_with_correct_box": [
+    0,
+    80,
+    90,
+    130,
+    160,
+    170,
+    320,
+    330,
+    340,
+    350,
+    360,
+    370,
+    390,
+    400,
+    410,
+    420,
+    430,
+    460,
+    470,
+    480
+  ],
+  "num_sampled_frames_with_correct_box": 20
+}

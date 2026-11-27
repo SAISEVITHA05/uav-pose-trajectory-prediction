@@ -1,0 +1,9 @@
+Model,Variant,HeldOut_262_FA,Test_10_FA,Test_10_FP_Files,drone_image_Detected,Video_50f_Coverage_960,Video_Avg_Boxes
+Baseline_Seraphim,baseline,72.5% (190/262),40.0% (4/10),"Screenshot 2026-11-24 203109.png, Screenshot 2026-11-24 203710.png, Screenshot 2026-11-24 204144.png, Screenshot 2026-11-24 204158.png",YES,86.0% (43/50),1.14
+Baseline_Seraphim,variant1_margin,53.4% (140/262),10.0% (1/10),Screenshot 2026-11-24 203109.png,NO,86.0% (43/50),1.12
+Baseline_Seraphim,variant2_size_guard,61.8% (162/262),10.0% (1/10),Screenshot 2026-11-24 203109.png,YES,86.0% (43/50),1.14
+Baseline_Seraphim,variant3_calibrated,61.1% (160/262),10.0% (1/10),Screenshot 2026-11-24 203109.png,NO,86.0% (43/50),1.14
+HardNeg_v2,baseline,14.9% (39/262),40.0% (4/10),"Screenshot 2026-11-24 203109.png, Screenshot 2026-11-24 203851.png, Screenshot 2026-11-24 204144.png, Screenshot 2026-11-24 204158.png",NO,74.0% (37/50),1.30
+HardNeg_v2,variant1_margin,8.4% (22/262),10.0% (1/10),Screenshot 2026-11-24 203109.png,NO,74.0% (37/50),1.30
+HardNeg_v2,variant2_size_guard,9.9% (26/262),10.0% (1/10),Screenshot 2026-11-24 203109.png,NO,74.0% (37/50),1.30
+HardNeg_v2,variant3_calibrated,10.7% (28/262),10.0% (1/10),Screenshot 2026-11-24 203109.png,NO,74.0% (37/50),1.30
